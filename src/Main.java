@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello world!");
+        DataTypes printDatatypes= new DataTypes();//object creation
+        printDatatypes.dataTypes();//method calling
     }
 }
