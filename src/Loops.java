@@ -1,8 +1,7 @@
 public class Loops {
     //for loop
     void forLoop(){
-        int i=0;
-        for(i=0;i<=5;i++){
+        for(int i=0;i<=5;i++){
             System.out.println(i);
         }
     }

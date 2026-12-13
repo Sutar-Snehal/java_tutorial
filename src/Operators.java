@@ -50,4 +50,12 @@ public class Operators {
         System.out.println("Assignment Operator: "+(x/=5));
         System.out.println("Assignment Operator: "+(x%=5));
     }
+
+    void checkLogicalNot(){
+        String name="Snehal";
+        int i=6;
+        if (!(i==5) && name=="Snehal"){
+            System.out.println("This is my name");
+        }
+    }
 }
